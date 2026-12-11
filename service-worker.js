@@ -1,4 +1,4 @@
-const CACHE_NAME = 'parabolas-390r-v1';
+const CACHE_NAME = 'parabolas-390r-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,7 +6,9 @@ const ASSETS_TO_CACHE = [
   './data.js',
   './app.js',
   './manifest.json',
-  './assets/hero-jesus-teaching.jpg'
+  './assets/hero-jesus-teaching.jpg',
+  './assets/icon-192.png',
+  './assets/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
