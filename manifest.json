@@ -1,0 +1,17 @@
+{
+  "name": "Parábolas de Jesús | Religión 390R",
+  "short_name": "Parábolas 390R",
+  "description": "Guía interactiva de estudio bíblico SUD sobre las 29 parábolas y enseñanzas simbólicas de Jesucristo.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5EFE2",
+  "theme_color": "#2F3A2B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/hero-jesus-teaching.jpg",
+      "sizes": "1344x756",
+      "type": "image/jpeg"
+    }
+  ]
+}
